@@ -101,7 +101,7 @@ class EntitiesSelector extends AbstractComponent
         ContextInterface $context,
         UrlInterface $urlBuilder,
         UiComponentGenerator $uiComponentGenerator,
-        ArrayManager $arrayManager = null,
+        ?ArrayManager $arrayManager = null,
         array $components = [],
         array $data = [],
         array $requiredColumnFields = []

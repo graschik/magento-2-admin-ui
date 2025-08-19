@@ -24,7 +24,7 @@ class DataProvider extends ModifierPoolDataProvider implements DataProviderInter
         $name,
         array $meta = [],
         array $data = [],
-        PoolInterface $pool = null
+        ?PoolInterface $pool = null
     ) {
         parent::__construct(
             $name,
